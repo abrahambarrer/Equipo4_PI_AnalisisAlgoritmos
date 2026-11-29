@@ -1,0 +1,55 @@
+Algoritmo,Caso,n,Comparaciones,Intercambios,Tiempo (ms),Estado
+Bubble Sort optimizado,Aleatorio,1000,499200,246314,161.100600,OK
+Selection Sort,Aleatorio,1000,499500,994,73.165000,OK
+Insertion Sort,Aleatorio,1000,247306,246314,88.201600,OK
+Merge Sort,Aleatorio,1000,8685,19952,5.890100,OK
+Quick Sort,Aleatorio,1000,10365,4848,3.416900,OK
+Heap Sort,Aleatorio,1000,16907,9104,5.306700,OK
+Bubble Sort optimizado,Ordenado,1000,999,0,0.164700,OK
+Selection Sort,Ordenado,1000,499500,0,59.008000,OK
+Insertion Sort,Ordenado,1000,999,0,0.208300,OK
+Merge Sort,Ordenado,1000,4932,19952,2.947000,OK
+Quick Sort,Ordenado,1000,499500,0,71.844800,OK
+Heap Sort,Ordenado,1000,17583,9708,5.294600,OK
+Bubble Sort optimizado,Inverso,1000,499500,499500,149.092100,OK
+Selection Sort,Inverso,1000,499500,500,87.027300,OK
+Insertion Sort,Inverso,1000,499500,499500,151.749400,OK
+Merge Sort,Inverso,1000,5044,19952,3.201200,OK
+Quick Sort,Inverso,1000,499500,500,71.524600,OK
+Heap Sort,Inverso,1000,15965,8316,4.727400,OK
+Bubble Sort optimizado,Aleatorio,10000,49990050,25020148,17120.198800,OK
+Selection Sort,Aleatorio,10000,49995000,9992,7606.560100,OK
+Insertion Sort,Aleatorio,10000,25030138,25020148,11683.210800,OK
+Merge Sort,Aleatorio,10000,120393,267232,78.363500,OK
+Quick Sort,Aleatorio,10000,158474,65326,44.930400,OK
+Heap Sort,Aleatorio,10000,235287,124246,104.431300,OK
+Bubble Sort optimizado,Ordenado,10000,9999,0,3.337100,OK
+Selection Sort,Ordenado,10000,49995000,0,11453.192100,OK
+Insertion Sort,Ordenado,10000,9999,0,2.819600,OK
+Merge Sort,Ordenado,10000,64608,267232,49.922200,OK
+Quick Sort,Ordenado,10000,,,,Desbordamiento (RecursionError)
+Heap Sort,Ordenado,10000,244460,131956,109.423800,OK
+Bubble Sort optimizado,Inverso,10000,49995000,49995000,29853.911500,OK
+Selection Sort,Inverso,10000,49995000,5000,10839.918500,OK
+Insertion Sort,Inverso,10000,49995000,49995000,28170.286400,OK
+Merge Sort,Inverso,10000,69008,267232,97.825600,OK
+Quick Sort,Inverso,10000,,,,Desbordamiento (RecursionError)
+Heap Sort,Inverso,10000,226682,116696,185.994200,OK
+Bubble Sort optimizado,Aleatorio,50000,1249971840,625095849,753664.260900,OK
+Selection Sort,Aleatorio,50000,1249975000,49991,357703.537800,OK
+Insertion Sort,Aleatorio,50000,625145828,625095849,489042.596700,OK
+Merge Sort,Aleatorio,50000,718271,1568928,645.696000,OK
+Quick Sort,Aleatorio,50000,929711,454623,418.025600,OK
+Heap Sort,Aleatorio,50000,1409622,737422,977.380900,OK
+Bubble Sort optimizado,Ordenado,50000,49999,0,32.531300,OK
+Selection Sort,Ordenado,50000,1249975000,0,753756.257600,OK
+Insertion Sort,Ordenado,50000,49999,0,47.747500,OK
+Merge Sort,Ordenado,50000,382512,1568928,646.342600,OK
+Quick Sort,Ordenado,50000,,,,Desbordamiento (RecursionError)
+Heap Sort,Ordenado,50000,1455442,773184,1522.929400,OK
+Bubble Sort optimizado,Inverso,50000,1249975000,1249974986,1192129.572400,OK
+Selection Sort,Inverso,50000,1249975000,25003,815527.166500,OK
+Insertion Sort,Inverso,50000,1249975000,1249974986,1092880.841300,OK
+Merge Sort,Inverso,50000,401959,1568928,423.372300,OK
+Quick Sort,Inverso,50000,,,,Desbordamiento (RecursionError)
+Heap Sort,Inverso,50000,1366047,698892,1573.888500,OK

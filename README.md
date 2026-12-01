@@ -21,7 +21,7 @@ Además, incluye un experimento para comparar el comportamiento de los seis algo
 ## Estructura del repositorio
 
 ```text
-EquipoX_PI_AnalisisAlgoritmos/
+Equipo4_PI_AnalisisAlgoritmos/
 │
 ├── src/
 │   ├── main.py
